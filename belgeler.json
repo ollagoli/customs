@@ -1,0 +1,630 @@
+{
+  "belgeler": [
+    {
+      "id": "ZXCVBNMLKJHGFDSA098765",
+      "belge_basligi": {
+        "ulke": "جمهورية العراق - هه‌رێمی کوردستان - عێراق",
+        "bakanlik": "وزارة المالية - وه‌زاره‌تی دارایی و ئابووری",
+        "kurum": "الهيئة العامة للكمارك - به‌ڕێوه‌به‌رایه‌تی گشتی گومرگ",
+        "belge_turu": "التصريحة الكمركية - ڕاگه‌یاندنی گومرگی",
+        "kopya_turu": "نسخة الكمارك - وێنه‌ی گومرگ"
+      },
+      "web_alanlari": {
+        "tasrih_no": "8003516396751",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "duhul_tasrih_no": "8003516396751.",
+        "tarih_duhul_irak": "2025-05-07 09:15:22 .",
+        "arac_veya_sefer_no": "68ADF582/14AAN505.",
+        "saik_ismi": "NECAT YIGIT.",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_adi": "هشيار عمر علي.",
+        "barkod_manifests": "8672406876927.",
+        "istimare_racmiye_no": "3621382.",
+        "teslim_veya_tefrig_yeri": "هه‌ولێر.",
+        "gumruk_sebil_no": "11173608.",
+        "toplam_gumruk_risumu": "1249 دولار",
+        "toplam_vergi": "563 دولار",
+        "mal_kiymeti": "24980.00 دولار"
+      },
+      "tasrih_bilgileri": {
+        "tasrih_no": "8003516396751",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "tarih": "2025-05-07 09:15:22 .",
+        "saat_ve_irak_giris": "2025-05-07 09:15:22 .",
+        "duhul_tasrih_no": "8003516396751.",
+        "arac_veya_sefer_no": "68ADF582/14AAN505.",
+        "plaka_ve_rumuz": "68ADF582/14AAN505.",
+        "saik_ismi": "NECAT YIGIT.",
+        "awb_no": "NECAT YIGIT. / AWB"
+      },
+      "mustevrid_bilgileri": {
+        "tacir_kodu": "3774",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_kodu": "421",
+        "vekil_adi": "هشيار عمر علي."
+      },
+      "diger_bilgiler": {
+        "barkod_manifests": "8672406876927.",
+        "istimare_racmiye_no": "3621382.",
+        "teslim_veya_tefrig_yeri": "هه‌ولێر.",
+        "gumruk_sebil_no": "11173608.",
+        "ihrac_ajansi": "",
+        "uyeler": "به‌خشروا",
+        "izin_no": ""
+      },
+      "kiymet_ve_resumlar": {
+        "toplam_gumruk_risumu": "1249 دولار",
+        "toplam_vergi": "563 دولار",
+        "mal_kiymeti": "24980.00 دولار",
+        "toplam_agirlik_kg": "24980",
+        "paket_adedi": "1"
+      },
+      "mal_kalemleri": [
+        {
+          "hs_kodu": "39189000",
+          "malin_turu": "طبقات بلاستيكية لسقوف الثانوية/قرميد بلاستيك",
+          "ambalaj_adedi": "1",
+          "miktar": "24980",
+          "birim": "كغم",
+          "m_kemiyet": "24980",
+          "gumruk_risim_orani": "1249",
+          "vergi": "563"
+        }
+      ],
+      "imza_ve_muhur": {
+        "duzenleyen": "هاريوان صالح قاسم",
+        "duzenleme_tarihi": "07/05/2025",
+        "sol_muhur": {
+          "isim": "هشيار عمر علي",
+          "kod": "421",
+          "telefon": "0750 459 8787"
+        },
+        "sag_muhur": {
+          "isim": "Standard Company Ibrahim Khalil Border",
+          "tarih": "07-05-2025",
+          "kod": "30"
+        },
+        "barkod_sol": "5025050702131 (1)",
+        "barkod_sag": "8 003516 396751"
+      }
+    },
+    {
+      "id": "QWERTYUIOPasdfghjklzxc",
+      "belge_basligi": {
+        "ulke": "جمهورية العراق - هه‌رێمی کوردستان - عێراق",
+        "bakanlik": "وزارة المالية - وه‌زاره‌تی دارایی و ئابووری",
+        "kurum": "الهيئة العامة للكمارك - به‌ڕێوه‌به‌رایه‌تی گشتی گومرگ",
+        "belge_turu": "التصريحة الكمركية - ڕاگه‌یاندنی گومرگی",
+        "kopya_turu": "نسخة التاجر - وێنه‌ی بازرگان"
+      },
+      "web_alanlari": {
+        "tasrih_no": "8003611599262",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "duhul_tasrih_no": "8003611599262.",
+        "tarih_duhul_irak": "2025-07-10 11:42:18 .",
+        "arac_veya_sefer_no": "68ADF581/14AAN400.",
+        "saik_ismi": "DOGAN SAROHAN.",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_adi": "هشيار عمر علي.",
+        "barkod_manifests": "8672407813433.",
+        "istimare_racmiye_no": "3621383.",
+        "teslim_veya_tefrig_yeri": "دهوك - دهۆك.",
+        "gumruk_sebil_no": "11173609.",
+        "toplam_gumruk_risumu": "1298 دولار",
+        "toplam_vergi": "584 دولار",
+        "mal_kiymeti": "25950.00 دولار"
+      },
+      "tasrih_bilgileri": {
+        "tasrih_no": "8003611599262",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "tarih": "2025-07-10 11:42:18 .",
+        "saat_ve_irak_giris": "2025-07-10 11:42:18 .",
+        "duhul_tasrih_no": "8003611599262.",
+        "arac_veya_sefer_no": "68ADF581/14AAN400.",
+        "plaka_ve_rumuz": "68ADF581/14AAN400.",
+        "saik_ismi": "DOGAN SAROHAN.",
+        "awb_no": "DOGAN SAROHAN. / AWB"
+      },
+      "mustevrid_bilgileri": {
+        "tacir_kodu": "3774",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_kodu": "421",
+        "vekil_adi": "هشيار عمر علي."
+      },
+      "diger_bilgiler": {
+        "barkod_manifests": "8672407813433.",
+        "istimare_racmiye_no": "3621383.",
+        "teslim_veya_tefrig_yeri": "دهوك - دهۆك.",
+        "gumruk_sebil_no": "11173609.",
+        "ihrac_ajansi": "",
+        "uyeler": "به‌خشروا",
+        "izin_no": ""
+      },
+      "kiymet_ve_resumlar": {
+        "toplam_gumruk_risumu": "1298 دولار",
+        "toplam_vergi": "584 دولار",
+        "mal_kiymeti": "25950.00 دولار",
+        "toplam_agirlik_kg": "25950",
+        "paket_adedi": "1"
+      },
+      "mal_kalemleri": [
+        {
+          "hs_kodu": "39201000",
+          "malin_turu": "طبقات للبلاستيك وتغليف الفرق من المثاني",
+          "ambalaj_adedi": "1",
+          "miktar": "25950",
+          "birim": "كغم",
+          "m_kemiyet": "25950",
+          "gumruk_risim_orani": "1298",
+          "vergi": "584"
+        }
+      ],
+      "imza_ve_muhur": {
+        "duzenleyen": "هاريوان صالح قاسم",
+        "duzenleme_tarihi": "10/07/2025",
+        "sol_muhur": {
+          "isim": "هشيار عمر علي",
+          "kod": "421",
+          "telefon": "0750 459 8787"
+        },
+        "sag_muhur": {
+          "isim": "IBRAHIM AL-KHAIL CUSTOMS",
+          "tarih": "10-07-2025",
+          "tur": "مانفيست"
+        },
+        "barkod_sol": "5025070904071 (1)",
+        "barkod_sag": "8 003611 599262"
+      }
+    },
+    {
+      "id": "OEVLRFFMQyphY2lmY2Qr",
+      "belge_basligi": {
+        "ulke": "جمهورية العراق - هه‌رێمی کوردستان - عێراق",
+        "bakanlik": "وزارة المالية - وه‌زاره‌تی دارایی و ئابووری",
+        "kurum": "الهيئة العامة للكمارك - به‌ڕێوه‌به‌رایه‌تی گشتی گومرگ",
+        "belge_turu": "التصريحة الكمركية - ڕاگه‌یاندنی گومرگی",
+        "kopya_turu": "نسخة التاجر - وێنه‌ی بازرگان"
+      },
+      "web_alanlari": {
+        "tasrih_no": "8403612028523",
+        "daira_el_is_dar": "كمارك اقليم كوردستان - كمرك دهوك.",
+        "duhul_tasrih_no": "8003612677297.",
+        "tarih_duhul_irak": "2025-08-10 13:34:04 .",
+        "arac_veya_sefer_no": "24E38254.",
+        "saik_ismi": "صبري ابراهيم محمد.",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_adi": "هشيار عمر علي.",
+        "barkod_manifests": "8672408551259.",
+        "istimare_racmiye_no": "3621384.",
+        "teslim_veya_tefrig_yeri": "موصل.",
+        "gumruk_sebil_no": "11173610.",
+        "toplam_gumruk_risumu": "1215 دولار",
+        "toplam_vergi": "547 دولار",
+        "mal_kiymeti": "24300.00 دولار"
+      },
+      "tasrih_bilgileri": {
+        "tasrih_no": "8403612028523",
+        "daira_el_is_dar": "كمارك اقليم كوردستان - كمرك دهوك.",
+        "tarih": "2025-08-10 13:34:04 .",
+        "saat_ve_irak_giris": "2025-08-10 13:34:04 .",
+        "duhul_tasrih_no": "8003612677297.",
+        "arac_veya_sefer_no": "24E38254.",
+        "plaka_ve_rumuz": "24E38254.",
+        "saik_ismi": "صبري ابراهيم محمد.",
+        "awb_no": "صبري ابراهيم محمد. / AWB"
+      },
+      "mustevrid_bilgileri": {
+        "tacir_kodu": "3774",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_kodu": "42",
+        "vekil_adi": "هشيار عمر علي."
+      },
+      "diger_bilgiler": {
+        "barkod_manifests": "8672408551259.",
+        "istimare_racmiye_no": "3621384.",
+        "teslim_veya_tefrig_yeri": "موصل.",
+        "gumruk_sebil_no": "11173610.",
+        "ihrac_ajansi": "",
+        "uyeler": "",
+        "izin_no": ""
+      },
+      "kiymet_ve_resumlar": {
+        "toplam_gumruk_risumu": "1215 دولار",
+        "toplam_vergi": "547 دولار",
+        "mal_kiymeti": "24300.00 دولار",
+        "toplam_agirlik_kg": "24300",
+        "paket_adedi": "1"
+      },
+      "mal_kalemleri": [
+        {
+          "hs_kodu": "39189000",
+          "malin_turu": "طبقات بلاستيكية لسقوف الثانوية/قرميد بلاستيك",
+          "ambalaj_adedi": "1",
+          "miktar": "24300",
+          "birim": "كغم",
+          "m_kemiyet": "24300",
+          "gumruk_risim_orani": "1215",
+          "vergi": "547"
+        }
+      ],
+      "imza_ve_muhur": {
+        "duzenleyen": "هاريوان صالح قاسم",
+        "duzenleme_tarihi": "10/08/2025",
+        "sol_muhur": {
+          "isim": "هشيار عمر علي",
+          "kod": "421",
+          "telefon": "0750 459 8787"
+        },
+        "sag_muhur": {
+          "isim": "IBRAHIM AL-KHAIL CUSTOMS",
+          "tarih": "10-08-2025",
+          "tur": "مانفيست"
+        },
+        "barkod_sol": "5025081002057 (1)",
+        "barkod_sag": "8 003612 677297"
+      }
+    },
+    {
+      "id": "MNBVCXZLKJHGFDSAPOIUYT",
+      "belge_basligi": {
+        "ulke": "جمهورية العراق - هه‌رێمی کوردستان - عێراق",
+        "bakanlik": "وزارة المالية - وه‌زاره‌تی دارایی و ئابووری",
+        "kurum": "الهيئة العامة للكمارك - به‌ڕێوه‌به‌رایه‌تی گشتی گومرگ",
+        "belge_turu": "التصريحة الكمركية - ڕاگه‌یاندنی گومرگی",
+        "kopya_turu": "نسخة التاجر - وێنه‌ی بازرگان"
+      },
+      "web_alanlari": {
+        "tasrih_no": "8003612677297",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "duhul_tasrih_no": "8003612677297.",
+        "tarih_duhul_irak": "2025-08-10 14:15:00 .",
+        "arac_veya_sefer_no": "68ADF582/14AAN400.",
+        "saik_ismi": "YUSUF YALCIN.",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_adi": "هشيار عمر علي.",
+        "barkod_manifests": "8672408551259.",
+        "istimare_racmiye_no": "3621385.",
+        "teslim_veya_tefrig_yeri": "موصل.",
+        "gumruk_sebil_no": "11173611.",
+        "toplam_gumruk_risumu": "1225 دولار",
+        "toplam_vergi": "552 دولار",
+        "mal_kiymeti": "24500.00 دولار"
+      },
+      "tasrih_bilgileri": {
+        "tasrih_no": "8003612677297",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "tarih": "2025-08-10 14:15:00 .",
+        "saat_ve_irak_giris": "2025-08-10 14:15:00 .",
+        "duhul_tasrih_no": "8003612677297.",
+        "arac_veya_sefer_no": "68ADF582/14AAN400.",
+        "plaka_ve_rumuz": "24E38254.",
+        "saik_ismi": "YUSUF YALCIN.",
+        "awb_no": "YUSUF YALCIN. / AWB"
+      },
+      "mustevrid_bilgileri": {
+        "tacir_kodu": "3774",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_kodu": "42",
+        "vekil_adi": "هشيار عمر علي."
+      },
+      "diger_bilgiler": {
+        "barkod_manifests": "8672408551259.",
+        "istimare_racmiye_no": "3621385.",
+        "teslim_veya_tefrig_yeri": "موصل.",
+        "gumruk_sebil_no": "11173611.",
+        "ihrac_ajansi": "",
+        "uyeler": "",
+        "izin_no": ""
+      },
+      "kiymet_ve_resumlar": {
+        "toplam_gumruk_risumu": "1225 دولار",
+        "toplam_vergi": "552 دولار",
+        "mal_kiymeti": "24500.00 دولار",
+        "toplam_agirlik_kg": "24500",
+        "paket_adedi": "1"
+      },
+      "mal_kalemleri": [
+        {
+          "hs_kodu": "39189000",
+          "malin_turu": "طبقات بلاستيكية لسقوف الثانوية/قرميد بلاستيك",
+          "ambalaj_adedi": "1",
+          "miktar": "24500",
+          "birim": "كغم",
+          "m_kemiyet": "24500",
+          "gumruk_risim_orani": "1225",
+          "vergi": "552"
+        }
+      ],
+      "imza_ve_muhur": {
+        "duzenleyen": "هاريوان صالح قاسم",
+        "duzenleme_tarihi": "10/08/2025",
+        "sol_muhur": {
+          "isim": "هشيار عمر علي",
+          "kod": "421",
+          "telefon": "0750 459 8787"
+        },
+        "sag_muhur": {
+          "isim": "IBRAHIM AL-KHAIL CUSTOMS",
+          "tarih": "10-08-2025",
+          "tur": "مانفيست"
+        },
+        "barkod_sol": "5025081002057 (1)",
+        "barkod_sag": "8 003612 677297"
+      }
+    },
+    {
+      "id": "KLMNPRSTUvWxYz123456",
+      "belge_basligi": {
+        "ulke": "جمهورية العراق - هه‌رێمی کوردستان - عێراق",
+        "bakanlik": "وزارة المالية - وه‌زاره‌تی دارایی و ئابووری",
+        "kurum": "الهيئة العامة للكمارك - به‌ڕێوه‌به‌رایه‌تی گشتی گومرگ",
+        "belge_turu": "التصريحة الكمركية - ڕاگه‌یاندنی گومرگی",
+        "kopya_turu": "نسخة التاجر - وێنه‌ی بازرگان"
+      },
+      "web_alanlari": {
+        "tasrih_no": "8003613298682",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "duhul_tasrih_no": "8003613298682.",
+        "tarih_duhul_irak": "2025-08-25 16:20:45 .",
+        "arac_veya_sefer_no": "47PA113/47PA114.",
+        "saik_ismi": "MAHMUT SAROHAN.",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_adi": "هشيار عمر علي.",
+        "barkod_manifests": "8672408372809.",
+        "istimare_racmiye_no": "3621386.",
+        "teslim_veya_tefrig_yeri": "بغداد - به‌غدا.",
+        "gumruk_sebil_no": "11173612.",
+        "toplam_gumruk_risumu": "1218 دولار",
+        "toplam_vergi": "549 دولار",
+        "mal_kiymeti": "24350.00 دولار"
+      },
+      "tasrih_bilgileri": {
+        "tasrih_no": "8003613298682",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "tarih": "2025-08-25 16:20:45 .",
+        "saat_ve_irak_giris": "2025-08-25 16:20:45 .",
+        "duhul_tasrih_no": "8003613298682.",
+        "arac_veya_sefer_no": "47PA113/47PA114.",
+        "plaka_ve_rumuz": "47PA113/47PA114.",
+        "saik_ismi": "MAHMUT SAROHAN.",
+        "awb_no": "MAHMUT SAROHAN. / AWB"
+      },
+      "mustevrid_bilgileri": {
+        "tacir_kodu": "3774",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_kodu": "421",
+        "vekil_adi": "هشيار عمر علي."
+      },
+      "diger_bilgiler": {
+        "barkod_manifests": "8672408372809.",
+        "istimare_racmiye_no": "3621386.",
+        "teslim_veya_tefrig_yeri": "بغداد - به‌غدا.",
+        "gumruk_sebil_no": "11173612.",
+        "ihrac_ajansi": "",
+        "uyeler": "به‌خشروا",
+        "izin_no": ""
+      },
+      "kiymet_ve_resumlar": {
+        "toplam_gumruk_risumu": "1218 دولار",
+        "toplam_vergi": "549 دولار",
+        "mal_kiymeti": "24350.00 دولار",
+        "toplam_agirlik_kg": "24350",
+        "paket_adedi": "1"
+      },
+      "mal_kalemleri": [
+        {
+          "hs_kodu": "39201000",
+          "malin_turu": "طبقات للبلاستيك وتغليف الفرق من المثاني",
+          "ambalaj_adedi": "1",
+          "miktar": "12092",
+          "birim": "كغم",
+          "m_kemiyet": "12092",
+          "gumruk_risim_orani": "605",
+          "vergi": "613"
+        },
+        {
+          "hs_kodu": "39189000",
+          "malin_turu": "طبقات بلاستيكية لسقوف الثانوية/قرميد بلاستيك",
+          "ambalaj_adedi": "1",
+          "miktar": "12258",
+          "birim": "كغم",
+          "m_kemiyet": "12258",
+          "gumruk_risim_orani": "613",
+          "vergi": "613"
+        }
+      ],
+      "imza_ve_muhur": {
+        "duzenleyen": "هاريوان صالح قاسم",
+        "duzenleme_tarihi": "25/08/2025",
+        "sol_muhur": {
+          "isim": "هشيار عمر علي",
+          "kod": "421",
+          "telefon": "0750 459 8787"
+        },
+        "sag_muhur": {
+          "isim": "IBRAHIM AL-KHAIL CUSTOMS",
+          "tarih": "25-08-2025",
+          "tur": "مانفيست"
+        },
+        "barkod_sol": "5025082500325 (1)",
+        "barkod_sag": "8 003613 298682"
+      }
+    },
+    {
+      "id": "ASDFGHJKLQWERTYUIOP1234",
+      "belge_basligi": {
+        "ulke": "جمهورية العراق - هه‌رێمی کوردستان - عێراق",
+        "bakanlik": "وزارة المالية - وه‌زاره‌تی دارایی و ئابووری",
+        "kurum": "الهيئة العامة للكمارك - به‌ڕێوه‌به‌رایه‌تی گشتی گومرگ",
+        "belge_turu": "التصريحة الكمركية - ڕاگه‌یاندنی گومرگی",
+        "kopya_turu": "نسخة الكمارك - وێنه‌ی گومرگ"
+      },
+      "web_alanlari": {
+        "tasrih_no": "8003614028820",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "duhul_tasrih_no": "8003614028820.",
+        "tarih_duhul_irak": "2025-10-27 10:30:15 .",
+        "arac_veya_sefer_no": "47AEG55/33AJN70.",
+        "saik_ismi": "KAZIM AYDOGAN.",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_adi": "هشيار عمر علي.",
+        "barkod_manifests": "8672409258258.",
+        "istimare_racmiye_no": "3621387.",
+        "teslim_veya_tefrig_yeri": "دهوك - دهۆك.",
+        "gumruk_sebil_no": "11173613.",
+        "toplam_gumruk_risumu": "1203 دولار",
+        "toplam_vergi": "542 دولار",
+        "mal_kiymeti": "24050.00 دولار"
+      },
+      "tasrih_bilgileri": {
+        "tasrih_no": "8003614028820",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "tarih": "2025-10-27 10:30:15 .",
+        "saat_ve_irak_giris": "2025-10-27 10:30:15 .",
+        "duhul_tasrih_no": "8003614028820.",
+        "arac_veya_sefer_no": "47AEG55/33AJN70.",
+        "plaka_ve_rumuz": "47AEG55/33AJN70.",
+        "saik_ismi": "KAZIM AYDOGAN.",
+        "awb_no": "KAZIM AYDOGAN. / AWB"
+      },
+      "mustevrid_bilgileri": {
+        "tacir_kodu": "3774",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_kodu": "421",
+        "vekil_adi": "هشيار عمر علي."
+      },
+      "diger_bilgiler": {
+        "barkod_manifests": "8672409258258.",
+        "istimare_racmiye_no": "3621387.",
+        "teslim_veya_tefrig_yeri": "دهوك - دهۆك.",
+        "gumruk_sebil_no": "11173613.",
+        "ihrac_ajansi": "",
+        "uyeler": "به‌خشروا",
+        "izin_no": ""
+      },
+      "kiymet_ve_resumlar": {
+        "toplam_gumruk_risumu": "1203 دولار",
+        "toplam_vergi": "542 دولار",
+        "mal_kiymeti": "24050.00 دولار",
+        "toplam_agirlik_kg": "24050",
+        "paket_adedi": "1"
+      },
+      "mal_kalemleri": [
+        {
+          "hs_kodu": "39189000",
+          "malin_turu": "طبقات بلاستيكية لسقوف الثانوية/قرميد بلاستيك",
+          "ambalaj_adedi": "1",
+          "miktar": "24050",
+          "birim": "كغم",
+          "m_kemiyet": "24050",
+          "gumruk_risim_orani": "1203",
+          "vergi": "542"
+        }
+      ],
+      "imza_ve_muhur": {
+        "duzenleyen": "هاريوان صالح قاسم",
+        "duzenleme_tarihi": "27/10/2025",
+        "sol_muhur": {
+          "isim": "هشيار عمر علي",
+          "kod": "421",
+          "telefon": "0750 459 8787"
+        },
+        "sag_muhur": {
+          "isim": "Standard Company Ibrahim Khalil Border",
+          "tarih": "27-10-2025",
+          "kod": "32"
+        },
+        "barkod_sol": "5025102702460 (1)",
+        "barkod_sag": "8 003614 028820"
+      }
+    },
+    {
+      "id": "POIUYTREWQLKJHGFDSAMNB",
+      "belge_basligi": {
+        "ulke": "جمهورية العراق - هه‌رێمی کوردستان - عێراق",
+        "bakanlik": "وزارة المالية - وه‌زاره‌تی دارایی و ئابووری",
+        "kurum": "الهيئة العامة للكمارك - به‌ڕێوه‌به‌رایه‌تی گشتی گومرگ",
+        "belge_turu": "التصريحة الكمركية - ڕاگه‌یاندنی گومرگی",
+        "kopya_turu": "نسخة الكمارك - وێنه‌ی گومرگ"
+      },
+      "web_alanlari": {
+        "tasrih_no": "8003615446197",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "duhul_tasrih_no": "8003615446197.",
+        "tarih_duhul_irak": "2025-11-05 11:05:33 .",
+        "arac_veya_sefer_no": "5HB3018/47ACB461.",
+        "saik_ismi": "RESAT YILDIZ.",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_adi": "هشيار عمر علي.",
+        "barkod_manifests": "8672409508610.",
+        "istimare_racmiye_no": "3621388.",
+        "teslim_veya_tefrig_yeri": "بغداد - به‌غدا.",
+        "gumruk_sebil_no": "11173614.",
+        "toplam_gumruk_risumu": "1213 دولار",
+        "toplam_vergi": "546 دولار",
+        "mal_kiymeti": "24250.00 دولار"
+      },
+      "tasrih_bilgileri": {
+        "tasrih_no": "8003615446197",
+        "daira_el_is_dar": "كمرك دهوك - نێبراهیم خه‌لیل.",
+        "tarih": "2025-11-05 11:05:33 .",
+        "saat_ve_irak_giris": "2025-11-05 11:05:33 .",
+        "duhul_tasrih_no": "8003615446197.",
+        "arac_veya_sefer_no": "5HB3018/47ACB461.",
+        "plaka_ve_rumuz": "5HB3018/47ACB461.",
+        "saik_ismi": "RESAT YILDIZ.",
+        "awb_no": "RESAT YILDIZ. / AWB"
+      },
+      "mustevrid_bilgileri": {
+        "tacir_kodu": "3774",
+        "tacir_adi": "كومپانيا ڕواني عدن للتجارة العامة.",
+        "vekil_kodu": "421",
+        "vekil_adi": "هشيار عمر علي."
+      },
+      "diger_bilgiler": {
+        "barkod_manifests": "8672409508610.",
+        "istimare_racmiye_no": "3621388.",
+        "teslim_veya_tefrig_yeri": "بغداد - به‌غدا.",
+        "gumruk_sebil_no": "11173614.",
+        "ihrac_ajansi": "",
+        "uyeler": "به‌خشروا",
+        "izin_no": ""
+      },
+      "kiymet_ve_resumlar": {
+        "toplam_gumruk_risumu": "1213 دولار",
+        "toplam_vergi": "546 دولار",
+        "mal_kiymeti": "24250.00 دولار",
+        "toplam_agirlik_kg": "24250",
+        "paket_adedi": "1"
+      },
+      "mal_kalemleri": [
+        {
+          "hs_kodu": "39189000",
+          "malin_turu": "طبقات بلاستيكية لسقوف الثانوية/قرميد بلاستيك",
+          "ambalaj_adedi": "1",
+          "miktar": "24250",
+          "birim": "كغم",
+          "m_kemiyet": "24250",
+          "gumruk_risim_orani": "1213",
+          "vergi": "546"
+        }
+      ],
+      "imza_ve_muhur": {
+        "duzenleyen": "هاريوان صالح قاسم",
+        "duzenleme_tarihi": "05/11/2025",
+        "sol_muhur": {
+          "isim": "هشيار عمر علي",
+          "kod": "421",
+          "telefon": "0750 459 8787"
+        },
+        "sag_muhur": {
+          "isim": "Standard Company Ibrahim Khalil Border",
+          "tarih": "05-11-2025",
+          "kod": "31"
+        },
+        "barkod_sol": "5025110503346 (1)",
+        "barkod_sag": "8 003615 446197"
+      }
+    }
+  ]
+}
